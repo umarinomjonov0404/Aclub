@@ -1,0 +1,88 @@
+.residents{
+    margin-top: 63%;
+
+    &__content{
+        display: flex;
+        flex-direction: column;
+        gap: 100px;
+
+        &__el{
+            display: flex;
+            align-items: flex-end;
+            gap: 100px;
+
+            .el{
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+
+                &__title{
+                    position: relative;
+                    span{
+                        font-size: 50px;
+                        color: #31373F;
+                        font-weight: 400;
+                    }
+                    @include title(400, #31373F)
+                }
+
+                &__title::before{
+                    content: url(../../img/home/img.png);
+                    position: absolute;
+                    left: 650px;
+                    top: 160px;
+                }
+
+                &__text:nth-child(2){
+                    margin-top: 30px;
+                    width: 81%;
+                }
+
+                &__text{
+                    width: 75%;
+                    @include card_text(400, #31373F)
+                }
+            }
+
+            .link{
+                position: relative;
+                left: -170px;
+                top: 70px;
+                padding: 20px 100px;
+                background-color: #F0F0F3;
+                color: #0F8A9F;
+                white-space: nowrap;
+                font-size: 24px;
+                font-weight: 700;
+                border-radius: 90px;
+            }
+        }
+
+        .swiper{
+            width: 100%;
+            margin-top: 10px;
+
+            .swiper-slide{
+                position: relative;
+                
+                .swiper__slide__img{
+                    width: 300px;
+                    height: 540px;
+                }
+
+                .swiper__slide__icon{
+                    position: absolute;
+                    left: 140px;
+                    top: 250px;
+                    font-size: 50px;
+                    color: #F0F0F380;
+                    transition: all 0.3s ease;
+                }
+
+                .swiper__slide__icon:hover{
+                    color: #0F8A9F;
+                }
+            }
+        }
+    }
+}

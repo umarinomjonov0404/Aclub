@@ -1,0 +1,89 @@
+.header{
+    position: fixed;
+    width: 100%;
+    height: 110px;
+    background: linear-gradient(95.59deg, #1F8CA2 25.08%, #295F6E 91.91%);
+    z-index: 999;
+
+    &__nav{
+        padding: 20px 0px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        &__logo{
+            width: 210px;
+            height: 75px;
+
+            .logo{
+                width: 205px;
+                height: 75px;
+            }
+        }
+
+        &__item{
+            display: flex;
+            align-items: center;
+            gap: 35px;
+
+            .link{
+                position: relative;
+                transition: all 0.3s ease;
+                @include card_text(400, $white)
+            }
+
+            .link:hover{
+                @include card_text(700, $white)
+            }
+        }
+
+        &__card{
+            display: flex;
+            align-items: center;
+            gap: 40px;
+
+            .item{
+                display: flex;
+                align-items: center;
+                gap: 5px; 
+
+                &__span{
+                    position: relative;
+                    width: 50px;
+                    height: 30px;
+                    background-color: #1F8CA2;
+                    border-radius: 15px;
+                }
+
+                &__span::before{
+                    content: "";
+                    position: absolute;
+                    width: 23px;
+                    height: 23px;
+                    background-color: $white;
+                    border-radius: 50%;
+                    left: 3px;
+                    top: 3px;
+                }
+
+                &__text{
+                    @include text(400, $white)
+                }
+            }
+
+            .num{
+                padding: 10px 10px;
+                background-color: $white;
+                color: #0F8A9F;
+                font-size: 18px;
+                font-weight: 700;
+                border-radius: 91px;
+
+                &__icon{
+                    margin: 0px 5px;
+                    font-size: 18px;
+                }
+            }
+        }
+    }
+}

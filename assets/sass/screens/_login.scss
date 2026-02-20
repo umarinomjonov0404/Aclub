@@ -1,0 +1,120 @@
+.login{
+    padding: 250px 0px;
+
+    &__content{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background-color: #F0F0F3;
+        box-shadow: -20px -20px 20px 0px #FFFFFF80;
+        box-shadow: 10px 10px 20px 0px #AEAEC066;
+        box-shadow: 4px 4px 6px 0px #FFFFFF80 inset;
+        padding: 70px 100px;
+        border-radius: 80px;
+        background-image: url(../../img/home/bac_1img.png);
+        background-repeat: no-repeat;
+        background-size: contain;
+        background-position: right;
+        position: relative;
+
+        &::before{
+            position: absolute;
+            content: url(../../img/home/login_1img.png);
+            left: 80%;
+            top: -220px;
+        }
+
+        &__item{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+
+            .title{
+                width: 60%;
+                text-align: center;
+                font-size: 22px;
+                font-weight: 700;
+                color: #31373F;
+            }
+
+            .text{
+
+                span{
+                    @include card_text(700, #0F8A9F)
+                }
+                @include card_text(400, #31373F)
+            }
+        }
+
+        &__wrap{
+            margin-left: -330px;
+            padding: 50px 0px 0px 0px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: flex-start;
+
+            .card{
+                display: flex;
+                flex-direction: column;
+                gap: 5px;
+
+                &__text{
+                    font-size: 16px;
+                    font-weight: 400;
+                    color: #31373F;
+                }
+
+                &__inp{
+                    border: 2px solid $white;
+                    padding: 15px 500px 15px 40px;
+                    border-radius: 50px;
+                    font-size: 18px;
+                    font-weight: 400;
+                    color: $black;
+                    box-shadow: -20px -20px 20px 0px #FFFFFF80;
+                    box-shadow: 10px 10px 20px 0px #AEAEC066;
+                    box-shadow: 4px 4px 6px 0px #FFFFFF80 inset;
+
+                }
+            }
+
+            .item{
+                margin-top: 10px;
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+
+                &__card{
+                    display: flex;
+                    gap: 20px;
+                    align-items: center;
+
+                    &__chec{
+                        width: 25px;
+                        height: 25px;
+                    }
+
+                    &__text{
+                        @include text(400, #31373F)
+                    }
+                }
+            }
+
+            .link{
+                margin-top: 20px;
+                padding: 20px 150px;
+                box-shadow: -20px -20px 20px 0px #FFFFFF80;
+                box-shadow: 10px 10px 20px 0px #AEAEC066;
+                box-shadow: 4px 4px 6px 0px #FFFFFF80 inset;
+                border-radius: 90px;
+                background-color: $white;
+                color: #0F8A9F;
+                transform: translateX(150px);
+                font-size: 22px;
+                font-weight: 700;
+
+            }
+        }
+    }
+}

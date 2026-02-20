@@ -1,0 +1,83 @@
+.intro{
+    background-image: url(../../img/home/bac_img.svg);
+    padding: 200px 0px 0px 0px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+    &__content{
+
+        .wrap{
+            display: flex;
+            gap: 100px;
+        }
+
+        &__el{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            position: relative;
+
+            .title{
+                white-space: nowrap;
+                @include title(400, $white)
+            }
+
+            .text:nth-child(2){
+                margin-top: 200px;
+                @include card_text(400, #31373F)
+            }
+
+            .text{
+                @include card_text(400, #31373F)
+            }
+        }
+
+        &__img{
+            width: 600px;
+            height: 600px;
+            position: relative;
+            background-color: #F0F0F3;
+            border-radius: 50%;
+            box-shadow: 10px 10px 20px 0px #AEAEC066;
+            box-shadow: 4px 4px 6px 0px #FFFFFF80 inset;
+
+
+            .img{
+                width: 600px;
+                height: 600px;
+                border: 50px #F0F0F3 solid;
+                border-radius: 50%;
+            }
+        }
+
+        &__wrapper{
+            margin-top: 150px;
+            position: absolute;
+            display: flex;
+            gap: 100px;
+            align-items: center;
+
+            .frame{
+                width: 600px;
+                height: 690px;
+
+                &__img{
+                    width: 600px;
+                    height: 690px;
+                }
+            }
+
+            .el{
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+
+                &__text{
+                    width: 75%;
+                    @include card_text(400, #31373F)
+                }
+            }
+        }
+    }
+}
